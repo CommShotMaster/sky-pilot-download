@@ -39,10 +39,10 @@
   var sub = document.getElementById("main-download-sub");
   if (platform === "android") {
     main.href = RELEASE + "SkyPilot.apk";
-    sub.innerHTML = '<span lang="zh">安卓 APK，58 MB</span><span lang="en">Android APK, 58 MB</span>';
+    sub.innerHTML = '<span lang="zh">安卓 APK，56 MB</span><span lang="en">Android APK, 56 MB</span>';
   } else if (platform === "windows") {
     main.href = RELEASE + "SkyPilot-Windows.zip";
-    sub.innerHTML = '<span lang="zh">Windows 版，82 MB</span><span lang="en">For Windows, 82 MB</span>';
+    sub.innerHTML = '<span lang="zh">Windows 版，87 MB</span><span lang="en">For Windows, 87 MB</span>';
   } else if (platform === "ios") {
     sub.innerHTML = '<span lang="zh">iPhone 和 iPad 暂时不支持</span><span lang="en">Not on iPhone or iPad yet</span>';
   }
