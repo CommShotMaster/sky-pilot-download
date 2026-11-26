@@ -42,7 +42,7 @@
     sub.innerHTML = '<span lang="zh">安卓 APK，56 MB</span><span lang="en">Android APK, 56 MB</span>';
   } else if (platform === "windows") {
     main.href = RELEASE + "SkyPilot-Windows.zip";
-    sub.innerHTML = '<span lang="zh">Windows 版，87 MB</span><span lang="en">For Windows, 87 MB</span>';
+    sub.innerHTML = '<span lang="zh">Windows 版，88 MB</span><span lang="en">For Windows, 88 MB</span>';
   } else if (platform === "ios") {
     sub.innerHTML = '<span lang="zh">iPhone 和 iPad 暂时不支持</span><span lang="en">Not on iPhone or iPad yet</span>';
   }
